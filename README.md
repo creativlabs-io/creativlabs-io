@@ -1,16 +1,20 @@
-## Hi there 👋
+# Karen Zubrowski · CreativLabs.io
 
-<!--
-**creativlabs-io/creativlabs-io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build B2B founders an owned context layer: the business truth, evidence, decisions, and current operating state their AI tools need, on infrastructure the business controls. Keys handed over at completion.
 
-Here are some ideas to get you started:
+20+ years in B2B revenue, sales leadership, and the systems underneath. Now building the context infrastructure I spent those years wishing the tools could see. Edmonton, Canada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Strategy first. Automation second. Sovereignty always.**
+
+## Here
+
+- [`context-data-layer`](https://github.com/creativlabs-io/context-data-layer): the concept, the architecture, the verification receipts, and the proof. The build method is the paid engagement.
+
+More lands here as the lab produces it. The ugly parts get posted too.
+
+## Elsewhere
+
+- [CreativLabs.io](https://creativlabs.io)
+- [LinkedIn](https://www.linkedin.com/in/karen-creativlabs/)
+
+Stay Creativ.
