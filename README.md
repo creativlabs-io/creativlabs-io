@@ -6,7 +6,7 @@ I'm the silo bridge. I get what your business knows out of people's heads and ou
 
 ## Here
 
-- [The Company-Owned Intelligence Layer](https://github.com/creativlabs-io/context-data-layer): the concept, the architecture, the verification receipts, and the proof. The build method is the paid engagement.
+- [The Company-Owned Intelligence Layer](https://github.com/creativlabs-io/company-owned-intelligence-layer): the concept, the architecture, the verification receipts, and the proof. The build method is the paid engagement.
 
 More lands here as the lab produces it. The ugly parts get posted too.
 
